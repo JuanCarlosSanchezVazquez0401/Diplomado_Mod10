@@ -1,0 +1,94 @@
+La seguridad web consiste en un conjunto de practica tecnologias y politicas para proteger de daños o ataques
+
+Soluciones:
+	Autentificacion
+	Cifrado
+	Seguridad de la red
+	Respuesta a incidentes
+
+Autenticacion - control de acceso - rige quioen puede acceder a los datos, sistemas y aplicaciones - implica la vertificacion de la identidad de un usuario a traves de 
+varios pasos, incluida la MFA autenticacion multifactor, el control de acceso basado en roles y mas
+
+Cifrado - proceso a traves el cual se codifica texto en formato ilegible y necesita una clave para descifrarlos
+
+Seguridad en la red - proteger redes y sistemas, firewalls, sistemas de deteccion de intrus. y redes privadas virtuales VPN- identifica y resolver una vunerabilidad de la red antes de que
+pueda resultar en un acceso no autorizado
+
+Respuestas a incidentes - a pesar de las medidas de seguridad empleadas, muchas organizaciones siguen sufriendo intrusiones - las capacidades eficaces de respuesta a incidente como la
+deteccion de amenazas en tiempo real, la gestion de eventos y el analisis de registros
+
+Conceptos de vulnerabilidad
+Es una debilidad, fallo o deficiencia en el diseño, el codigo, la configuracion o los procesos de una aplicacion we
+Concepto de amenaza
+Es un agente, circunstancia o evento que tiene el potencial de aprovechar una debilidad para causar un daño [ciberdelicuente, virus, scriptmalicioso, error humano], representa la posibilidad de que algo salga mal
+Concepto de ataque
+Materializacion de una amenaza, es decir que ya hubo un ataque o accion ofensiva
+Comprometer una aplicacion web 
+Signfica que un atacante logo vulnerar las defensas
+Relacion entre los conceptos
+
+- LA VULNERABILIDAD ES U PUNTO DEBIL
+- AMENAZA ES EL PELIGRO LATENTE
+- ATAQUE ES LA ACCION
+
+Las amenazas atacan vulnerabilidades en el codigo, configuracion, o codependencias
+
+Se requieren estrategias de defensa que aborden los riesgos tradicionales, asi como a los emergentes
+
+Vulnerabilidades mas comunes en sistemas web 
+
+1ro Control de acceso roto, broken acces control
+	Permite a los usuarios actuar fuera de los permisos establecidos
+	Por ejemplo modificar datos de otros usuarios cabiando el URL o el ID
+
+2do Inyeccion en BD jerarquicas, sql o no sql
+	se envian datos no confiables a un interprete o como consulta permitiendo ejecutar comandos maliciosos en BD
+
+3ro Fallos criptograficos
+	Consiste en la exposicion de datos personales o sensibles como contraseñas numeros de tarjeta de credito por 
+	falta de cifrado o uso de algoritmos debiles, o transmision por canales inseguros como HTTP sin TLS
+
+4ta Mala configuracion de seguridad
+	Esta vulnerabilidad se observa en ajustes predeterminando inseguros, mensajes de error demasiados detalladdos que pueden revelar la arquitectura del sistema o funciones innecesarias
+	activadas
+
+5ta Componentes vulnerables o obsoletos
+	Uso de librerias, plugins frameworks o versiones de software con fallos de seguridad sin parches u obsoletos
+
+6to Fallos de identificacion o autenticacion
+	Contraseñas debiles, sistemas de recuperacion de cuentas defectuosos o fallos en la gestion de sesiones (cookies inseguras)
+
+7mo Diseño no seguro (insecure design)
+	Flujo de logica de negocio mal diseñados que no contemplan desde el inicio como evitar abusos o trampas por parte de los usuarios
+
+8vo Falsificacion de peticiones del lado del servidor
+	Ocurre cuando una app web obtiene u recurso remoto sin validad la URL proporcionada por le usuario, obligando al servidor a realizar peticiones a servicios internos sensibles
+
+9no Cross-site scripting
+	Inyeccion de scripts maliciosos JS en sitios web confiables que se ejecutan en el navegador a traves de usuarios
+
+Amenazas mas comunes
+	Son las acciones, actores o vectores 
+
+Pishing o ingenieria social
+	Engañar a usuarios con correos, mensajes, llamadas o ads
+
+Ataques de denegacion de servicio DDos
+	Enviar muchas peticiones trafico masivo, saturar la app para que quede inaccesible
+
+Ransomware / malware
+	Invasion de servidores o equipos conectados mediante codigo malicioso para cifrar datos, secuestrar operaciones o exigir rescates
+
+Man in the middle
+	Intercepcion de la comunicacion entre el suuario y el servidor para robar sesiones o credenciales cuando no se usa un canal seguro como HTTPS
+
+Ataques automatizados de fuerza bruta (credential stuffing)
+	Uso de bots que prueban miles de combinaciones de nombres de usuario y contraseñas robadas de filtraciones para entrar a las cuentas
+
+Explotacion de vulnerabilidades Zero-day
+	Ataques dirigidos que aprovechan los fallos de seguridad desconocidos por el fabricante
+
+Ataques a la cadena de suministros (Suply chain attack)
+	Insecion de codigo malicioso en dependencias de terceros. Por ejemplo, un paquete de NPM o un repositorio de codigo abierto que luego se integra a la app web
+
+

@@ -1,0 +1,20 @@
+{
+    "name": "juancarlossanchezvazquez0401/modulo10",
+    "description": "Practica modulo 10 PHP",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Juancarlossanchezvazquez0401\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Juan Carlos Sanchez Vazquez",
+            "email": "carloseseuve@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
